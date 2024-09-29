@@ -5,6 +5,9 @@ In order to get started with ChatGames we will need to go over the installation 
 It's a simple process and you can start playing right after downloading it!
 
 
+
+
+
 ## Installation
 
 1. Purchase and download the resource from the Spigot resource page ([ChatGames-Premium SpigotMC](https://www.spigotmc.org/resources/%E2%9E%A3-chatgames-1-8-1-20-x-%E2%9C%85-best-entertainment-for-your-chat-%E2%9C%85-17-games.107781/))
@@ -17,6 +20,10 @@ It's a simple process and you can start playing right after downloading it!
 
 
 
+
+
+
+
 ## Description
 
 ChatGames Premium is a simple chat game plugin that gives you all the choices to create the best entertainment in your chat!
@@ -24,6 +31,8 @@ ChatGames Premium is a simple chat game plugin that gives you all the choices to
 In order to get more familiarized with the features of the current version of the plugin, I will list some of the things that you will be able to enjoy while using ChatGames:
 
 - Supports 1.8 - 1.21
+
+
 
 ### Features
 
@@ -41,7 +50,13 @@ In order to get more familiarized with the features of the current version of th
 - Case-sensitive notifications
 
 
+
+
+
+
 ### Available Games
+
+
 
 **GAMES:**
 
@@ -56,6 +71,8 @@ FILLOUT - Fill in the missing letters of the word to win
 CLICKABLE - Be the fastest to click the text in chat to win
 HOVERABLE - Write the word in the hover of a text to win
 GUESS_THE_NUMBER - A range is given, and first to find the correct number wins
+
+
 
 **CHALLENGES:**
 
