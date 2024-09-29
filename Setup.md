@@ -146,6 +146,36 @@ unreverse:
 
 ***
 
+## Words
+
+In the **words.yml** file you will find a long list of words for each game with the following format:
+```YAML
+unscramble:
+  Words:
+    - 'Potion'
+    - 'Beacon'
+```
+
+Just change words for the games if you wish to do so, the only time it becomes a bit more "complicated" is when setting up the trivia questions:
+```YAML
+trivia:
+  data:
+    1: #Question ID
+      question: 'What year did Minecraft release?'
+      answers:
+        - '2011' 
+        - '2009' #Supports multiple answers
+    2:
+      question: 'Who is the creator of Minecraft?'
+      answers:
+        - 'Notch'
+```
+
+For each question, it should have the question ID, a question and the 'answers' section as a list even if you have only 1 answer.
+
+
+***
+
 
 ## Messages
 
