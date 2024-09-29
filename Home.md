@@ -4,8 +4,8 @@ In order to get started with ChatGames we will need to go over the installation 
 
 It's a simple process and you can start playing right after downloading it!
 
-
-
+![ChatGames-Picture](https://i.imgur.com/KreZFS1.png)
+***
 
 
 ## Installation
@@ -21,6 +21,8 @@ It's a simple process and you can start playing right after downloading it!
 
 
 
+***
+
 
 
 
@@ -31,6 +33,10 @@ ChatGames Premium is a simple chat game plugin that gives you all the choices to
 In order to get more familiarized with the features of the current version of the plugin, I will list some of the things that you will be able to enjoy while using ChatGames:
 
 - Supports 1.8 - 1.21
+
+
+
+***
 
 
 
@@ -52,6 +58,8 @@ In order to get more familiarized with the features of the current version of th
 
 
 
+***
+
 
 
 ### Available Games
@@ -60,26 +68,26 @@ In order to get more familiarized with the features of the current version of th
 
 **GAMES:**
 
-UNSCRAMBLE - Unscramble the scrambled word to win
-MATH - Solve the math equation in chat to win
-TRIVIA - Answer the question shown correctly to win
-REACTION - Be the fastest to type the word shown to win
-RANDOM - A random string is generated(caps, nums), type it to win
-UNREVERSE - Unreverse the reversed word to win
-VARIABLE - Find the value of the missing variable to win
-FILLOUT - Fill in the missing letters of the word to win
-CLICKABLE - Be the fastest to click the text in chat to win
-HOVERABLE - Write the word in the hover of a text to win
-GUESS_THE_NUMBER - A range is given, and first to find the correct number wins
+* UNSCRAMBLE - Unscramble the scrambled word to win
+* MATH - Solve the math equation in chat to win
+* TRIVIA - Answer the question shown correctly to win
+* REACTION - Be the fastest to type the word shown to win
+* RANDOM - A random string is generated(caps, nums), type it to win
+* UNREVERSE - Unreverse the reversed word to win
+* VARIABLE - Find the value of the missing variable to win
+* FILLOUT - Fill in the missing letters of the word to win
+* CLICKABLE - Be the fastest to click the text in chat to win
+* HOVERABLE - Write the word in the hover of a text to win
+* GUESS_THE_NUMBER - A range is given, and first to find the correct number wins
 
 
 
 **CHALLENGES:**
 
-HUNT - Hunt the monsters as fast as possible
-MINE - Mine the blocks as fast as possible
-PLACE - Place the blocks as fast as possible
-FISH - Fish the fishes as fast as possible
-EAT - Eat the food as fast as possible
-CRAFT - Craft the item as fast as possible
-FURNACE - Cook the item as fast as possible
+* HUNT - Hunt the monsters as fast as possible
+* MINE - Mine the blocks as fast as possible
+* PLACE - Place the blocks as fast as possible
+* FISH - Fish the fishes as fast as possible
+* EAT - Eat the food as fast as possible
+* CRAFT - Craft the item as fast as possible
+* FURNACE - Cook the item as fast as possible
