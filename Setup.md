@@ -105,7 +105,7 @@ The messages below are just titles sent to the player each time the game starts.
 
 **There will be additional settings for some of the games, but they are self-explanatory and only relevant to manage the workings of each game**
 
-
+**Races are very similar with the exception of the fact they only have 1 winner**
 
 ***
 
