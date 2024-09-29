@@ -2,6 +2,7 @@
 
 ChatGames is a plugin that you can use right after downloading without much to setup. It already comes with a significant amount of words and questions for the game to use by default, which you can leave or change as you like.
 
+It is recommended that you give players the **chatgames.play** permission if you want them to use it to ensure they can play.
 
 
 ***
